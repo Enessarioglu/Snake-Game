@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <BuildType Name="S" />
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="SnakeGamee/SnakeGamee.csproj" Id="03d991dc-54ac-4817-9432-118a144534be">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|c:\\users\\enes\\source\\repos\\snakegamee\\snakegamee\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|solutionrelative:snakegamee\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|C:\\Users\\Enes\\source\\repos\\SnakeGamee\\snakegamee\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|solutionrelative:snakegamee\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|C:\\Users\\Enes\\source\\repos\\SnakeGamee\\snakegamee\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|solutionrelative:snakegamee\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|C:\\Users\\Enes\\source\\repos\\SnakeGamee\\snakegamee\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03D991DC-54AC-4817-9432-118A144534BE}|SnakeGamee\\SnakeGamee.csproj|solutionrelative:snakegamee\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form2.cs",
+              "RelativeDocumentMoniker": "SnakeGamee\\Form2.cs",
+              "ToolTip": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form2.cs",
+              "RelativeToolTip": "SnakeGamee\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T16:31:17.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form1.cs",
+              "RelativeDocumentMoniker": "SnakeGamee\\Form1.cs",
+              "ToolTip": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form1.cs",
+              "RelativeToolTip": "SnakeGamee\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T13:46:58.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form1.cs",
+              "RelativeDocumentMoniker": "SnakeGamee\\Form1.cs",
+              "ToolTip": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form1.cs [Design]",
+              "RelativeToolTip": "SnakeGamee\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T13:46:55.971Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form2.cs",
+              "RelativeDocumentMoniker": "SnakeGamee\\Form2.cs",
+              "ToolTip": "C:\\Users\\Enes\\source\\repos\\SnakeGamee\\SnakeGamee\\Form2.cs [Design]",
+              "RelativeToolTip": "SnakeGamee\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:10:45.882Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
